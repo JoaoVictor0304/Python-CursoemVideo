@@ -1,3 +1,5 @@
+# Calcula o fatorial de um inteiro não negativo usando while e mostra os fatores da multiplicação.
+
 
 n = int(input('Digite um número inteiro não negativo: '))
 

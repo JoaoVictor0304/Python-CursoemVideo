@@ -1,3 +1,5 @@
+# Lê inteiros até receber 999 e mostra a quantidade e a soma dos valores, excluindo o 999.
+
 
 cont = 0
 soma = 0

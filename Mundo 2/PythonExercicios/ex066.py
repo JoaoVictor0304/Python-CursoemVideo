@@ -1,3 +1,5 @@
+# Usa while e break para ler inteiros até 999 e mostrar a quantidade e a soma sem incluir o 999.
+
 cont = 0
 soma = 0
 

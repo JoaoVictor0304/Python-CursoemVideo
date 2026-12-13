@@ -1,3 +1,5 @@
+# Cadastra produtos e mostra o total gasto, quantos custam mais de R$ 1000 e o produto mais barato.
+
 total = 0
 mais_de_1000 = 0
 quantidade = 0

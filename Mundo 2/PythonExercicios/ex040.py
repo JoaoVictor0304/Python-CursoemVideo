@@ -1,3 +1,5 @@
+# Calcula a média de duas notas e informa aprovação, recuperação ou reprovação.
+
 '''Crie um programa que leia duas notas de um aluno e calcule sua média, mostrando uma mensagem no final, de acordo com a média atingida:
 - Média abaixo de 5.0:
 REPROVADO

@@ -1,3 +1,5 @@
+# Lê o peso de cinco pessoas e mostra o maior e o menor peso.
+
 
 maior = 0
 menor = 0

@@ -1,3 +1,5 @@
+# Conta as ocorrências da letra A em uma frase e mostra a primeira e a última posição.
+
 frase = str(input('Digite uma frase: ')).upper().strip()
 
 letrasA = frase.count('A')

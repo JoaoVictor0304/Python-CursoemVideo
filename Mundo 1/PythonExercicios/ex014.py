@@ -1,3 +1,5 @@
+# Converte uma temperatura de graus Celsius para Fahrenheit.
+
 c = float(input('Informe a temperatura em °C: '))
 
 f = (c * 9 / 5) + 32

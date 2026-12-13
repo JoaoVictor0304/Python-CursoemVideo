@@ -1,3 +1,5 @@
+# Verifica se um carro ultrapassou 80 km/h e calcula a multa de R$ 7 por km/h excedente.
+
 vel = int(input('Qual a velocidade atual do carro? '))
 
 if vel > 80:

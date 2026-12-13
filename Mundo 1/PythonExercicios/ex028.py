@@ -1,3 +1,5 @@
+# Sorteia um número de 0 a 5 e verifica se o jogador acerta em uma tentativa.
+
 from random import randint
 from time import sleep
 

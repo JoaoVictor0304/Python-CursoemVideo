@@ -1,3 +1,5 @@
+# Calcula o preço de um produto com desconto de 5%.
+
 n = float(input('Qual é o preço do produto: R$'))
 
 preco = n - (n*0.05)

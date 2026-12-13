@@ -1,3 +1,5 @@
+# Compara dois números inteiros e informa qual é o maior ou se são iguais.
+
 '''Escreva um programa que leia dois números inteiros e compare-os, mostrando na tela uma mensagem:
 - O primeiro valor é maior
 - O Segundo valor é maior

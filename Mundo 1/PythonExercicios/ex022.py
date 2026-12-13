@@ -1,3 +1,5 @@
+# Analisa um nome completo, mostrando maiúsculas, minúsculas e a quantidade de letras.
+
 nome = str(input('Digite seu nome completo: ')).strip() # strip retira os espaços no inicio e no fim do que está sendo inserido
 
 print('Analisando seu nome...')

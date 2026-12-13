@@ -1,3 +1,5 @@
+# Lê os nomes de quatro alunos e sorteia a ordem de apresentação.
+
 import random
 
 n1 = input('Primeiro aluno: ')

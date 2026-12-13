@@ -1,3 +1,5 @@
+# Verifica se uma frase é um palíndromo, desconsiderando espaços e diferenças de maiúsculas.
+
 frase = str(input('Digite uma frase: ')).strip().upper()
 palavras = frase.split()
 junto = ''.join(palavras)

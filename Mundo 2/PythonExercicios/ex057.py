@@ -1,3 +1,5 @@
+# Lê o sexo de uma pessoa e repete a pergunta até receber M ou F.
+
 
 sexo = input('Digite o sexo [M/F]: ').strip().upper()
 

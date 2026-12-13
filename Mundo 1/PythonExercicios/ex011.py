@@ -1,3 +1,5 @@
+# Calcula a área de uma parede e a quantidade de tinta necessária para pintá-la.
+
 largura = float(input('Largura da parede: '))
 altura = float(input('Altura da parede: '))
 

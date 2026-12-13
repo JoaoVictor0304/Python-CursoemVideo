@@ -1,3 +1,5 @@
+# Verifica se três segmentos formam um triângulo e o classifica pelos lados.
+
 '''Refaça o desafio 035 dos triângulos, acrescentando o recurso de mostrar que tipo de triângulo será formado:
 - Equilátero: todos os lados iguais.
 - Isósceles: dois lados iguais.

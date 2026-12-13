@@ -1,3 +1,5 @@
+# Cadastra idades e sexos e conta pessoas acima de 18 anos, homens e mulheres abaixo de 20 anos.
+
 mais_de_18 = 0
 homens = 0
 mulheres_menos_de_20 = 0

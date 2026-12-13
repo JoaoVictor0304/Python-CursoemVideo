@@ -1,3 +1,5 @@
+# Calcula a idade de um atleta e informa sua categoria na natação.
+
 '''A confederação nacional de natação precisa de um programa que leia o ano de nascimento de um atleta e mostre sua categoria, de acordo com a idade:
 - Até 9 anos: MIRIM
 - Até 14 anos: INFANTIL

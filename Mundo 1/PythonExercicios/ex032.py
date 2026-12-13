@@ -1,3 +1,5 @@
+# Verifica se um ano é bissexto, permitindo consultar o ano atual ao digitar 0.
+
 from datetime import date
 
 ano = int(input('Que ano você quer analisar? Coloque 0 para analisar o ano atual: '))

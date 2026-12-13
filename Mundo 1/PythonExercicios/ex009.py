@@ -1,3 +1,5 @@
+# Lê um número inteiro e mostra sua tabuada de 1 a 10.
+
 n = int(input('Digite um número para ver sua tabuada: '))
 
 print('-'*12)

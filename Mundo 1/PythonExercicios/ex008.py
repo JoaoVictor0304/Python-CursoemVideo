@@ -1,3 +1,5 @@
+# Converte uma distância em metros para centímetros e milímetros.
+
 m = float(input('Uma distância em metros: '))
 
 cm = m * 100

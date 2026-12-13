@@ -1,3 +1,5 @@
+# Lê seis números inteiros e conta e soma apenas os valores pares.
+
 s = 0
 cont = 0
 

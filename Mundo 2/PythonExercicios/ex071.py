@@ -1,3 +1,5 @@
+# Simula um saque e informa a quantidade de cédulas de R$ 50, R$ 20, R$ 10 e R$ 1 entregues.
+
 print('CAIXA ELETRÔNICO')
 valor = int(input('Qual valor deseja sacar? R$ '))
 

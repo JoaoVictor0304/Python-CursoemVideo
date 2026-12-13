@@ -1,3 +1,5 @@
+# Exibe um menu para somar, multiplicar ou comparar dois valores, trocar os números ou sair.
+
 
 opcao = '0'
 

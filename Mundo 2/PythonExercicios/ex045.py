@@ -1,3 +1,5 @@
+# Joga pedra, papel e tesoura contra o computador e informa o resultado.
+
 '''Crie um programa que faça o computador jogar jokenpô com você.'''
 
 from random import randint

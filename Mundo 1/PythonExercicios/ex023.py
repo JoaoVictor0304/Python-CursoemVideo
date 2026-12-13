@@ -1,3 +1,5 @@
+# Lê um número de 0 a 9999 e mostra seus algarismos de unidade, dezena, centena e milhar.
+
 num = int(input('Digite um número de 0 a 9999: '))
 
 u = num // 1 % 10

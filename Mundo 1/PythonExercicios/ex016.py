@@ -1,3 +1,5 @@
+# Lê um número real e mostra sua parte inteira.
+
 import math
 
 num = float(input('Digite um número real: '))

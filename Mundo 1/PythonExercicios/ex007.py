@@ -1,3 +1,5 @@
+# Lê duas notas de um aluno e calcula a média entre elas.
+
 n1 = float(input('A primeira nota do aluno: '))
 n2 = float(input('A segunda nota do aluno: '))
 

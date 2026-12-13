@@ -1,3 +1,5 @@
+# Calcula o preço de uma passagem conforme a distância da viagem.
+
 distancia = int(input('Digite qual é a distância da viagem em Km: '))
 
 if distancia <= 200:

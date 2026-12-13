@@ -1,3 +1,5 @@
+# Lê uma quantidade e mostra os primeiros termos da sequência de Fibonacci usando while.
+
 
 n = int(input('Quantos termos de Fibonacci você quer mostrar? '))
 

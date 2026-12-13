@@ -1,3 +1,5 @@
+# Lê o primeiro termo e a razão de uma PA e mostra os dez primeiros termos usando while.
+
 
 p = int(input('Digite o primeiro termo: '))
 r = int(input('Digite a razão: '))

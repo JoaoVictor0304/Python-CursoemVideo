@@ -1,3 +1,5 @@
+# Calcula a prestação de uma casa e aprova o empréstimo se ela não exceder 30% do salário.
+
 '''Escreve um programa para aprovar o empréstimo bancário para a compra de uma casa. O programa vai perguntar o valor da casa, o salário do comprador
 e em quantos anos ele vai pagar. 
 Calcule o valor da prestação mensal, sabendo que ele não vai poder exceder 30% do salário ou então o empréstimo será negado.'''

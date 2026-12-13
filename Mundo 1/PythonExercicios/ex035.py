@@ -1,3 +1,5 @@
+# Lê três segmentos e verifica se eles podem formar um triângulo.
+
 print('-=-'*20)
 print('Analisador de Triângulos')
 print('-=-'*20)

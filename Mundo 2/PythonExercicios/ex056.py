@@ -1,3 +1,5 @@
+# Analisa quatro pessoas e mostra a média de idade, o homem mais velho e quantas mulheres têm menos de 20 anos.
+
 
 nomeVelho = ''
 maiorIdade = 0

@@ -1,3 +1,5 @@
+# Mostra dez termos de uma PA e permite solicitar mais termos até informar a quantidade 0.
+
 
 p = int(input('Digite o primeiro termo: '))
 r = int(input('Digite a razão: '))

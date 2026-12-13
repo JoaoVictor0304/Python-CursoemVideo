@@ -1,3 +1,5 @@
+# Sorteia um número de 0 a 10 e conta os palpites necessários para o jogador acertar.
+
 from random import randint
 
 computador = randint(0, 10)

@@ -1,3 +1,5 @@
+# Joga par ou ímpar contra o computador até a primeira derrota e conta as vitórias consecutivas.
+
 from random import randint
 
 vitorias = 0

@@ -1,3 +1,5 @@
+# Lê sete anos de nascimento e conta as pessoas com 21 anos ou mais e as menores de 21.
+
 from datetime import date
 
 atual = date.today().year

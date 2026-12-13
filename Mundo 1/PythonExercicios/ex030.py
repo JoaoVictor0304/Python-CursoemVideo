@@ -1,3 +1,5 @@
+# Lê um número inteiro e informa se ele é par ou ímpar.
+
 num = int(input('Digite um número inteiro: '))
 
 par = num % 2

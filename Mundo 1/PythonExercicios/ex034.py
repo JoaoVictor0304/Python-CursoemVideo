@@ -1,3 +1,5 @@
+# Calcula um aumento salarial de 15% até R$ 1250 e de 10% acima desse valor.
+
 salario = float(input('Qual o salário do funcionário? R$'))
 
 if salario <= 1250:

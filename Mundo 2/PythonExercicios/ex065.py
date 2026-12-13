@@ -1,3 +1,5 @@
+# Lê inteiros enquanto o usuário desejar e mostra a média, o maior e o menor valor.
+
 
 menor = 0
 maior = 0

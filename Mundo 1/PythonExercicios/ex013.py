@@ -1,3 +1,5 @@
+# Calcula o novo salário de um funcionário após um aumento de 15%.
+
 n = float(input('Qual é o salário do funcionário? R$'))
 
 s = n + (n*0.15)

@@ -1,3 +1,5 @@
+# Lê um ângulo em graus e calcula seu seno, cosseno e tangente.
+
 import math
 
 angulo = float(input('Digite o ângulo que você deseja: '))

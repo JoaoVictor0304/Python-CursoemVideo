@@ -1,3 +1,5 @@
+# Reproduz o arquivo de áudio picapau.mp3 usando pygame.
+
 import pygame
 
 pygame.mixer.init()

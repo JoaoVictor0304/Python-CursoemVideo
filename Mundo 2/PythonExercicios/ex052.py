@@ -1,3 +1,5 @@
+# Conta os divisores de um número inteiro e informa se ele é primo.
+
 num = int(input('Digite um número: '))
 tot = 0
 
